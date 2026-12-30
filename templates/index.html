@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Reception AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='navbar.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    {% include "navbar.html" %}
+
+    <main class="home-shell">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">WELCOME TO CARECONNECT</p>
+                <h1>Care starts with a conversation.</h1>
+                <p class="hero-description">
+                    Get help finding a doctor, learning about hospital services,
+                    or taking the first step toward an appointment.
+                </p>
+                <div class="hero-actions">
+                    <a class="primary-action" href="#chat">
+                        Chat with Gentle Guide <span aria-hidden="true">→</span>
+                    </a>
+                    <a class="secondary-action" href="{{ url_for('admin_dashboard') }}">
+                        View dashboard
+                    </a>
+                </div>
+                <p class="hero-note">
+                    <span class="online-indicator"></span>
+                    Friendly help, one question at a time
+                </p>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="hero-orbit orbit-one"></div>
+                <div class="hero-orbit orbit-two"></div>
+                <div class="hero-hospital">🏥</div>
+                <div class="hero-note-card">
+                    <span class="note-check">✓</span>
+                    <span>Here for your next step</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="assistant-section" id="chat">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR VIRTUAL RECEPTIONIST</p>
+                    <h2>How can we help today?</h2>
+                </div>
+                <p>Ask a question below to get started.</p>
+            </div>
+
+            <section class="chatbot-card" aria-label="Gentle Guide chat">
+                <header class="chatbot-header">
+                    <div class="chatbot-avatar" aria-hidden="true">🏥</div>
+                    <div>
+                        <h2>Gentle Guide</h2>
+                        <p><span class="online-indicator"></span> Here to help</p>
+                    </div>
+                </header>
+
+                <div id="chatBox" class="chat-box" role="log" aria-live="polite">
+                    <div class="message bot">
+                        Hello! I'm Gentle Guide. How can I assist you today?
+                    </div>
+                </div>
+
+                <div class="input-area">
+                    <input
+                        type="text"
+                        id="messageInput"
+                        placeholder="Type your message..."
+                        aria-label="Type your message"
+                    >
+
+                    <button id="sendBtn" onclick="sendMessage()" aria-label="Send message">
+                        ➤
+                    </button>
+                </div>
+            </section>
+        </section>
+
+        <section class="help-cards" aria-label="Ways Gentle Guide can help">
+            <article class="help-card">
+                <span class="help-icon" aria-hidden="true">▦</span>
+                <h3>Appointments</h3>
+                <p>Get help preparing an appointment with a doctor.</p>
+            </article>
+            <article class="help-card">
+                <span class="help-icon" aria-hidden="true">✚</span>
+                <h3>Find a doctor</h3>
+                <p>Ask about doctors, specialties, and availability.</p>
+            </article>
+            <article class="help-card">
+                <span class="help-icon" aria-hidden="true">♡</span>
+                <h3>Hospital information</h3>
+                <p>Ask Gentle Guide about hospital services and information.</p>
+            </article>
+        </section>
+
+        <div class="booking-container">
+            {% include "booking form.html" %}
+        </div>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script src="{{ url_for('static', filename='signin.js') }}"></script>
+
+</body>
+</html>

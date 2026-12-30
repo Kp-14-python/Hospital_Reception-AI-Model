@@ -1,0 +1,37 @@
+
+<section id="appointment-section" class="appointment-section" hidden>
+    <h2>Book an Appointment</h2>
+    <p>Select a doctor and enter your appointment details.</p>
+
+    <form id="appointmentForm">
+        <label for="patientName">Patient Name</label>
+        <input id="patientName" type="text" required>
+
+        <label for="doctorSelect">Select Doctor</label>
+        <select id="doctorSelect" required>
+            <option value="">Loading doctors...</option>
+        </select>
+
+        <label for="appointmentDate">Appointment Date</label>
+        <input id="appointmentDate" type="date" required>
+
+        <label for="appointmentTime">Appointment Time</label>
+        <input id="appointmentTime" type="time"
+               step="1800" required>
+
+        <button type="submit">Review Appointment</button>
+    </form>
+
+    <div id="bookingReview" class="booking-review" hidden>
+        <h3>Confirm Your Appointment</h3>
+        <p id="bookingSummary"></p>
+        <button type="button" id="confirmBooking">
+            Confirm Appointment
+        </button>
+        <button type="button" id="cancelReview">
+            Cancel
+        </button>
+    </div>
+
+    <p id="bookingStatus" role="status"></p>
+</section>

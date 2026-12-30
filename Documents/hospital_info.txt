@@ -1,0 +1,29 @@
+
+Hospital Name: CareConnect Hospital
+Location: Toronto, Ontario, Canada
+
+Hospital Reception Hours:
+Monday to Friday: 8:00 AM - 8:00 PM
+Saturday: 9:00 AM - 5:00 PM
+Sunday: 10:00 AM - 4:00 PM
+
+Departments:
+1. Cardiology
+2. Neurology
+3. Orthopedics
+4. Dermatology
+5. Pediatrics
+6. General Medicine
+7. Emergency Department
+
+Appointment Information:
+Patients can request appointments through the
+hospital reception chatbot.
+
+Appointment confirmation depends on doctor
+availability.
+
+Emergency Services:
+Emergency services are available 24 hours a day.
+
+For medical emergencies, call 911 in Canada.

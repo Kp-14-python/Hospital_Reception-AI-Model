@@ -1,0 +1,78 @@
+
+Hospital Insurance Knowledge Base | Educational demo 2
+• Exclusions may involve pre-existing conditions, stability periods, non-emergency care, pregnancy, sports activities or
+travel advisories.
+• A visitor may need to pay upfront and seek reimbursement; direct billing is not guaranteed.
+• Without applicable insurance, patients may be charged directly. Ask the hospital billing office for estimates and
+payment policies.
+5. Student Health Coverage
+Some Canadian colleges and universities arrange health coverage for eligible students, including international students.
+The insurer, eligibility, effective dates, and benefits depend on the institution and plan. A student plan may provide
+emergency medical coverage, and may or may not include dental, prescription, vision or counselling benefits. Verify the
+official plan booklet and school enrollment status.
+6. Situation-Based Guidance (not definitive recommendations)
+Patient situation Options to investigate Important checks
+Ontario resident seeking a specialist Provincial plan; supplemental plan for
+non-insured services
+Residency eligibility; referral; whether service is
+insured
+International student needing dental
++ prescriptions
+School-sponsored plan; supplemental
+coverage
+Student eligibility; drug formulary; dental caps;
+waiting periods
+Visitor to Canada needing
+emergency protection
+Visitor/travel emergency medical policy Effective dates; emergency limits; pre-existing
+condition rules
+Eligible First Nations or Inuit patient Provincial/territorial plan plus NIHB where
+eligible
+Program eligibility; covered benefit; authorization
+Person covered by qualifying federal
+newcomer program
+IFHP where eligible Eligibility document; provider participation; benefit
+category
+No insurance and needs
+non-emergency care
+Self-pay and available community programs Price estimate; payment terms; available
+assistance
+7. Questions an Insurance Advisor Should Consider
+• Which province or territory is relevant? Is the person a resident, student, visitor or eligible for a federal program?
+• What benefit is needed: hospital care, emergency treatment, prescriptions, dental, vision, physiotherapy, or another
+service?
+• Is the need urgent? Do not delay emergency care to compare insurance.
+• Which documented plan is being considered, and what are its coverage limits, exclusions, waiting periods and cost?
+• Does the hospital independently confirm it accepts the plan, and does the insurer confirm eligibility and any required
+authorization?
+8. Rules for the AI Reception Agent
+• Answer using retrieved document evidence and identify the category or program discussed.
+• For plan recommendations, present suitable options to compare and explain the tradeoffs; do not claim a universal
+best policy.
+Hospital Insurance Knowledge Base | Educational demo 3
+• Do not invent insurer agreements, premiums, reimbursement amounts, medical eligibility or benefits not documented.
+• When evidence is missing, state what is unknown and direct the user to the insurer, official program or hospital billing
+office.
+• Avoid collecting patient IDs, policy numbers, diagnoses or other sensitive personal data for general insurance
+education.
+• If using uploaded patient policy PDFs, keep each user document private and separate from the shared hospital
+knowledge base.
+• Cite the relevant document section or page when answering.
+9. Questions the Agent Can Answer from This Document
+• What are the four main categories of health insurance in this hospital demo?
+• What kinds of services are typically insured by OHIP?
+• What is the difference between NIHB and private insurance?
+• I am a visitor to Canada: what travel insurance exclusions should I check?
+• I am an international student and need dental coverage: what options should I compare?
+• Does this document prove the hospital accepts Manulife or OHIP?
+10. Questions This Document Cannot Resolve
+It does not identify current hospital insurance contracts, specific purchasable plans or premiums, patient eligibility, active
+policy status, individual claims, detailed policy benefit limits, or insurer approval for a particular treatment. Such answers
+require official up-to-date program and plan documents and hospital/insurer verification.
+11. Suggested Official Reference Sources
+Government of Canada: canada.ca (health care system, federal health programs and travel insurance guidance). Ontario:
+ontario.ca/page/what-ohip-covers. NIHB:
+canada.ca/en/indigenous-services-canada/services/non-insured-health-benefits-first-nations-inuit.html. IFHP:
+canada.ca/en/immigration-refugees-citizenship/services/refugees/help-within-canada/health-care/interim-federal-health-program.html. For
+private and student plans, consult the current official insurer or institution policy booklet.
+Document purpose: searchable starter knowledge for a fictional hospital AI demonstration. Verify all details before use in real patient-facing
